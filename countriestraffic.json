@@ -1,0 +1,1600 @@
+{
+  "countries": [
+ {
+   "country_code": "US",
+   "country": "United States",
+   "region": "North America",
+   "internet_users_m": 310
+ },
+ {
+   "country_code": "CA",
+   "country": "Canada",
+   "region": "North America",
+   "internet_users_m": 36
+ },
+ {
+   "country_code": "MX",
+   "country": "Mexico",
+   "region": "North America",
+   "internet_users_m": 100
+ },
+ {
+   "country_code": "BR",
+   "country": "Brazil",
+   "region": "Latin America",
+   "internet_users_m": 181
+ },
+ {
+   "country_code": "AR",
+   "country": "Argentina",
+   "region": "Latin America",
+   "internet_users_m": 40
+ },
+ {
+   "country_code": "CL",
+   "country": "Chile",
+   "region": "Latin America",
+   "internet_users_m": 18
+ },
+ {
+   "country_code": "CO",
+   "country": "Colombia",
+   "region": "Latin America",
+   "internet_users_m": 39
+ },
+ {
+   "country_code": "GB",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "internet_users_m": 66
+ },
+ {
+   "country_code": "DE",
+   "country": "Germany",
+   "region": "Europe",
+   "internet_users_m": 78
+ },
+ {
+   "country_code": "FR",
+   "country": "France",
+   "region": "Europe",
+   "internet_users_m": 62
+ },
+ {
+   "country_code": "NL",
+   "country": "Netherlands",
+   "region": "Europe",
+   "internet_users_m": 17
+ },
+ {
+   "country_code": "ES",
+   "country": "Spain",
+   "region": "Europe",
+   "internet_users_m": 45
+ },
+ {
+   "country_code": "IT",
+   "country": "Italy",
+   "region": "Europe",
+   "internet_users_m": 51
+ },
+ {
+   "country_code": "SE",
+   "country": "Sweden",
+   "region": "Europe",
+   "internet_users_m": 10
+ },
+ {
+   "country_code": "PL",
+   "country": "Poland",
+   "region": "Europe",
+   "internet_users_m": 33
+ },
+ {
+   "country_code": "RU",
+   "country": "Russia",
+   "region": "Europe",
+   "internet_users_m": 130
+ },
+ {
+   "country_code": "TR",
+   "country": "Turkey",
+   "region": "Europe",
+   "internet_users_m": 72
+ },
+ {
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "region": "Middle East & N. Africa",
+   "internet_users_m": 10
+ },
+ {
+   "country_code": "EG",
+   "country": "Egypt",
+   "region": "Middle East & N. Africa",
+   "internet_users_m": 82
+ },
+ {
+   "country_code": "ZA",
+   "country": "South Africa",
+   "region": "Africa",
+   "internet_users_m": 45
+ },
+ {
+   "country_code": "NG",
+   "country": "Nigeria",
+   "region": "Africa",
+   "internet_users_m": 100
+ },
+ {
+   "country_code": "KE",
+   "country": "Kenya",
+   "region": "Africa",
+   "internet_users_m": 23
+ },
+ {
+   "country_code": "IN",
+   "country": "India",
+   "region": "Asia-Pacific",
+   "internet_users_m": 800
+ },
+ {
+   "country_code": "SG",
+   "country": "Singapore",
+   "region": "Asia-Pacific",
+   "internet_users_m": 5.5
+ },
+ {
+   "country_code": "JP",
+   "country": "Japan",
+   "region": "Asia-Pacific",
+   "internet_users_m": 105
+ },
+ {
+   "country_code": "KR",
+   "country": "South Korea",
+   "region": "Asia-Pacific",
+   "internet_users_m": 50
+ },
+ {
+   "country_code": "CN",
+   "country": "China",
+   "region": "Asia-Pacific",
+   "internet_users_m": 1050
+ },
+ {
+   "country_code": "HK",
+   "country": "Hong Kong",
+   "region": "Asia-Pacific",
+   "internet_users_m": 7
+ },
+ {
+   "country_code": "AU",
+   "country": "Australia",
+   "region": "Asia-Pacific",
+   "internet_users_m": 24
+ },
+ {
+   "country_code": "ID",
+   "country": "Indonesia",
+   "region": "Asia-Pacific",
+   "internet_users_m": 215
+ }
+],
+"traffic": [
+   {
+     "source": "US",
+     "target": "CA",
+     "traffic_volume_tbps": 2.25,
+     "link_type": "Terrestrial",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "CA",
+     "target": "US",
+     "traffic_volume_tbps": 0.9,
+     "link_type": "Terrestrial",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "US",
+     "target": "MX",
+     "traffic_volume_tbps": 4.58,
+     "link_type": "Terrestrial",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "MX",
+     "target": "US",
+     "traffic_volume_tbps": 1.25,
+     "link_type": "Terrestrial",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "US",
+     "target": "BR",
+     "traffic_volume_tbps": 4.13,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "BR",
+     "target": "US",
+     "traffic_volume_tbps": 1.32,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "US",
+     "target": "CO",
+     "traffic_volume_tbps": 2.84,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "CO",
+     "target": "US",
+     "traffic_volume_tbps": 0.64,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "US",
+     "target": "CL",
+     "traffic_volume_tbps": 1.8,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "CL",
+     "target": "US",
+     "traffic_volume_tbps": 0.45,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "US",
+     "target": "GB",
+     "traffic_volume_tbps": 5.47,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "GB",
+     "target": "US",
+     "traffic_volume_tbps": 3.32,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "US",
+     "target": "DE",
+     "traffic_volume_tbps": 4.25,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "DE",
+     "target": "US",
+     "traffic_volume_tbps": 2.46,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "US",
+     "target": "FR",
+     "traffic_volume_tbps": 2.6,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "FR",
+     "target": "US",
+     "traffic_volume_tbps": 1.26,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "US",
+     "target": "NL",
+     "traffic_volume_tbps": 3.09,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "NL",
+     "target": "US",
+     "traffic_volume_tbps": 2.39,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "US",
+     "target": "ES",
+     "traffic_volume_tbps": 3.2,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "ES",
+     "target": "US",
+     "traffic_volume_tbps": 1.01,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "US",
+     "target": "JP",
+     "traffic_volume_tbps": 5.66,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "JP",
+     "target": "US",
+     "traffic_volume_tbps": 2.38,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "US",
+     "target": "KR",
+     "traffic_volume_tbps": 2.73,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "KR",
+     "target": "US",
+     "traffic_volume_tbps": 1.23,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "US",
+     "target": "SG",
+     "traffic_volume_tbps": 3.45,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "SG",
+     "target": "US",
+     "traffic_volume_tbps": 2.05,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "US",
+     "target": "HK",
+     "traffic_volume_tbps": 2.32,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "HK",
+     "target": "US",
+     "traffic_volume_tbps": 1.2,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "US",
+     "target": "AU",
+     "traffic_volume_tbps": 2.86,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "AU",
+     "target": "US",
+     "traffic_volume_tbps": 0.81,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "US",
+     "target": "IN",
+     "traffic_volume_tbps": 3.96,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "IN",
+     "target": "US",
+     "traffic_volume_tbps": 1.29,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "CA",
+     "target": "GB",
+     "traffic_volume_tbps": 1.58,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "GB",
+     "target": "CA",
+     "traffic_volume_tbps": 2.46,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "CA",
+     "target": "MX",
+     "traffic_volume_tbps": 1.14,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "MX",
+     "target": "CA",
+     "traffic_volume_tbps": 0.89,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "MX",
+     "target": "CO",
+     "traffic_volume_tbps": 0.98,
+     "link_type": "Terrestrial",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "CO",
+     "target": "MX",
+     "traffic_volume_tbps": 0.81,
+     "link_type": "Terrestrial",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "MX",
+     "target": "ES",
+     "traffic_volume_tbps": 0.81,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "ES",
+     "target": "MX",
+     "traffic_volume_tbps": 1.06,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "BR",
+     "target": "AR",
+     "traffic_volume_tbps": 1.33,
+     "link_type": "Terrestrial",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "AR",
+     "target": "BR",
+     "traffic_volume_tbps": 1.02,
+     "link_type": "Terrestrial",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "BR",
+     "target": "CL",
+     "traffic_volume_tbps": 0.77,
+     "link_type": "Terrestrial",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "CL",
+     "target": "BR",
+     "traffic_volume_tbps": 0.58,
+     "link_type": "Terrestrial",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "BR",
+     "target": "CO",
+     "traffic_volume_tbps": 1.39,
+     "link_type": "Terrestrial",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "CO",
+     "target": "BR",
+     "traffic_volume_tbps": 1.13,
+     "link_type": "Terrestrial",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "BR",
+     "target": "ES",
+     "traffic_volume_tbps": 0.84,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "ES",
+     "target": "BR",
+     "traffic_volume_tbps": 0.96,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "BR",
+     "target": "ZA",
+     "traffic_volume_tbps": 1.48,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "ZA",
+     "target": "BR",
+     "traffic_volume_tbps": 1.2,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "AR",
+     "target": "CL",
+     "traffic_volume_tbps": 0.74,
+     "link_type": "Terrestrial",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "CL",
+     "target": "AR",
+     "traffic_volume_tbps": 0.65,
+     "link_type": "Terrestrial",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "AR",
+     "target": "ES",
+     "traffic_volume_tbps": 0.57,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "ES",
+     "target": "AR",
+     "traffic_volume_tbps": 0.85,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "CL",
+     "target": "CO",
+     "traffic_volume_tbps": 0.76,
+     "link_type": "Terrestrial",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "CO",
+     "target": "CL",
+     "traffic_volume_tbps": 0.85,
+     "link_type": "Terrestrial",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "GB",
+     "target": "DE",
+     "traffic_volume_tbps": 2.36,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "DE",
+     "target": "GB",
+     "traffic_volume_tbps": 2.04,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "GB",
+     "target": "FR",
+     "traffic_volume_tbps": 1.25,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "FR",
+     "target": "GB",
+     "traffic_volume_tbps": 1.02,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "GB",
+     "target": "NL",
+     "traffic_volume_tbps": 2.41,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "NL",
+     "target": "GB",
+     "traffic_volume_tbps": 3.21,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "GB",
+     "target": "ES",
+     "traffic_volume_tbps": 1.19,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "ES",
+     "target": "GB",
+     "traffic_volume_tbps": 0.74,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "GB",
+     "target": "SE",
+     "traffic_volume_tbps": 2.25,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "SE",
+     "target": "GB",
+     "traffic_volume_tbps": 1.66,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "GB",
+     "target": "PL",
+     "traffic_volume_tbps": 2.28,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "PL",
+     "target": "GB",
+     "traffic_volume_tbps": 1.33,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "GB",
+     "target": "AE",
+     "traffic_volume_tbps": 1,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "AE",
+     "target": "GB",
+     "traffic_volume_tbps": 0.73,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "GB",
+     "target": "ZA",
+     "traffic_volume_tbps": 1.82,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "ZA",
+     "target": "GB",
+     "traffic_volume_tbps": 0.79,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "GB",
+     "target": "NG",
+     "traffic_volume_tbps": 1.25,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "NG",
+     "target": "GB",
+     "traffic_volume_tbps": 0.38,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "GB",
+     "target": "EG",
+     "traffic_volume_tbps": 1.03,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "EG",
+     "target": "GB",
+     "traffic_volume_tbps": 0.44,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "GB",
+     "target": "IN",
+     "traffic_volume_tbps": 3.17,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "IN",
+     "target": "GB",
+     "traffic_volume_tbps": 1.56,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "GB",
+     "target": "KE",
+     "traffic_volume_tbps": 1.88,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "KE",
+     "target": "GB",
+     "traffic_volume_tbps": 0.6,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "DE",
+     "target": "NL",
+     "traffic_volume_tbps": 1.32,
+     "link_type": "Terrestrial",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "NL",
+     "target": "DE",
+     "traffic_volume_tbps": 2.23,
+     "link_type": "Terrestrial",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "DE",
+     "target": "FR",
+     "traffic_volume_tbps": 1.7,
+     "link_type": "Terrestrial",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "FR",
+     "target": "DE",
+     "traffic_volume_tbps": 1.57,
+     "link_type": "Terrestrial",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "DE",
+     "target": "IT",
+     "traffic_volume_tbps": 1.23,
+     "link_type": "Terrestrial",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "IT",
+     "target": "DE",
+     "traffic_volume_tbps": 0.87,
+     "link_type": "Terrestrial",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "DE",
+     "target": "PL",
+     "traffic_volume_tbps": 1.32,
+     "link_type": "Terrestrial",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "PL",
+     "target": "DE",
+     "traffic_volume_tbps": 0.86,
+     "link_type": "Terrestrial",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "DE",
+     "target": "SE",
+     "traffic_volume_tbps": 2.2,
+     "link_type": "Terrestrial",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "SE",
+     "target": "DE",
+     "traffic_volume_tbps": 1.87,
+     "link_type": "Terrestrial",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "DE",
+     "target": "RU",
+     "traffic_volume_tbps": 2.42,
+     "link_type": "Terrestrial",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "RU",
+     "target": "DE",
+     "traffic_volume_tbps": 1.4,
+     "link_type": "Terrestrial",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "DE",
+     "target": "TR",
+     "traffic_volume_tbps": 1.61,
+     "link_type": "Terrestrial",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "TR",
+     "target": "DE",
+     "traffic_volume_tbps": 0.98,
+     "link_type": "Terrestrial",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "FR",
+     "target": "ES",
+     "traffic_volume_tbps": 1.73,
+     "link_type": "Terrestrial",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "ES",
+     "target": "FR",
+     "traffic_volume_tbps": 1.42,
+     "link_type": "Terrestrial",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "FR",
+     "target": "IT",
+     "traffic_volume_tbps": 2.1,
+     "link_type": "Terrestrial",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "IT",
+     "target": "FR",
+     "traffic_volume_tbps": 1.5,
+     "link_type": "Terrestrial",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "FR",
+     "target": "NL",
+     "traffic_volume_tbps": 1.08,
+     "link_type": "Terrestrial",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "NL",
+     "target": "FR",
+     "traffic_volume_tbps": 1.72,
+     "link_type": "Terrestrial",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "FR",
+     "target": "EG",
+     "traffic_volume_tbps": 1.72,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "EG",
+     "target": "FR",
+     "traffic_volume_tbps": 0.81,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "FR",
+     "target": "NG",
+     "traffic_volume_tbps": 0.71,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "NG",
+     "target": "FR",
+     "traffic_volume_tbps": 0.27,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "FR",
+     "target": "SG",
+     "traffic_volume_tbps": 1.53,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "SG",
+     "target": "FR",
+     "traffic_volume_tbps": 1.82,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "FR",
+     "target": "ZA",
+     "traffic_volume_tbps": 1.17,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "ZA",
+     "target": "FR",
+     "traffic_volume_tbps": 0.79,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "NL",
+     "target": "SE",
+     "traffic_volume_tbps": 1.93,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "SE",
+     "target": "NL",
+     "traffic_volume_tbps": 1.03,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "NL",
+     "target": "PL",
+     "traffic_volume_tbps": 2.45,
+     "link_type": "Terrestrial",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "PL",
+     "target": "NL",
+     "traffic_volume_tbps": 1.07,
+     "link_type": "Terrestrial",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "ES",
+     "target": "IT",
+     "traffic_volume_tbps": 0.57,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "IT",
+     "target": "ES",
+     "traffic_volume_tbps": 0.67,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "IT",
+     "target": "EG",
+     "traffic_volume_tbps": 0.93,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "EG",
+     "target": "IT",
+     "traffic_volume_tbps": 0.73,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "IT",
+     "target": "TR",
+     "traffic_volume_tbps": 0.68,
+     "link_type": "Terrestrial",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "TR",
+     "target": "IT",
+     "traffic_volume_tbps": 0.68,
+     "link_type": "Terrestrial",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "IT",
+     "target": "AE",
+     "traffic_volume_tbps": 1,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "AE",
+     "target": "IT",
+     "traffic_volume_tbps": 1.14,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "SE",
+     "target": "PL",
+     "traffic_volume_tbps": 0.89,
+     "link_type": "Terrestrial",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "PL",
+     "target": "SE",
+     "traffic_volume_tbps": 0.78,
+     "link_type": "Terrestrial",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "SE",
+     "target": "RU",
+     "traffic_volume_tbps": 1.39,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "RU",
+     "target": "SE",
+     "traffic_volume_tbps": 1.04,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "PL",
+     "target": "RU",
+     "traffic_volume_tbps": 0.98,
+     "link_type": "Terrestrial",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "RU",
+     "target": "PL",
+     "traffic_volume_tbps": 0.73,
+     "link_type": "Terrestrial",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "RU",
+     "target": "TR",
+     "traffic_volume_tbps": 0.77,
+     "link_type": "Terrestrial",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "TR",
+     "target": "RU",
+     "traffic_volume_tbps": 0.81,
+     "link_type": "Terrestrial",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "RU",
+     "target": "CN",
+     "traffic_volume_tbps": 1.57,
+     "link_type": "Terrestrial",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "CN",
+     "target": "RU",
+     "traffic_volume_tbps": 1.97,
+     "link_type": "Terrestrial",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "TR",
+     "target": "AE",
+     "traffic_volume_tbps": 0.93,
+     "link_type": "Terrestrial",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "AE",
+     "target": "TR",
+     "traffic_volume_tbps": 1.25,
+     "link_type": "Terrestrial",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "TR",
+     "target": "EG",
+     "traffic_volume_tbps": 1.17,
+     "link_type": "Terrestrial",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "EG",
+     "target": "TR",
+     "traffic_volume_tbps": 0.76,
+     "link_type": "Terrestrial",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "AE",
+     "target": "IN",
+     "traffic_volume_tbps": 1.62,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "IN",
+     "target": "AE",
+     "traffic_volume_tbps": 1.46,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "AE",
+     "target": "EG",
+     "traffic_volume_tbps": 1.07,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "EG",
+     "target": "AE",
+     "traffic_volume_tbps": 0.64,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "AE",
+     "target": "SG",
+     "traffic_volume_tbps": 1.2,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "SG",
+     "target": "AE",
+     "traffic_volume_tbps": 1.74,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "AE",
+     "target": "KE",
+     "traffic_volume_tbps": 1.06,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "KE",
+     "target": "AE",
+     "traffic_volume_tbps": 0.56,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "AE",
+     "target": "ZA",
+     "traffic_volume_tbps": 0.94,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "ZA",
+     "target": "AE",
+     "traffic_volume_tbps": 0.77,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "EG",
+     "target": "KE",
+     "traffic_volume_tbps": 0.6,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "KE",
+     "target": "EG",
+     "traffic_volume_tbps": 0.47,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "EG",
+     "target": "IN",
+     "traffic_volume_tbps": 0.71,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "IN",
+     "target": "EG",
+     "traffic_volume_tbps": 0.96,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "ZA",
+     "target": "NG",
+     "traffic_volume_tbps": 0.74,
+     "link_type": "Terrestrial",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "NG",
+     "target": "ZA",
+     "traffic_volume_tbps": 0.51,
+     "link_type": "Terrestrial",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "ZA",
+     "target": "KE",
+     "traffic_volume_tbps": 0.42,
+     "link_type": "Terrestrial",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "KE",
+     "target": "ZA",
+     "traffic_volume_tbps": 0.28,
+     "link_type": "Terrestrial",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "ZA",
+     "target": "IN",
+     "traffic_volume_tbps": 0.62,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "IN",
+     "target": "ZA",
+     "traffic_volume_tbps": 0.75,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "NG",
+     "target": "KE",
+     "traffic_volume_tbps": 0.43,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "KE",
+     "target": "NG",
+     "traffic_volume_tbps": 0.45,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "KE",
+     "target": "IN",
+     "traffic_volume_tbps": 0.38,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "IN",
+     "target": "KE",
+     "traffic_volume_tbps": 0.69,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "IN",
+     "target": "SG",
+     "traffic_volume_tbps": 0.81,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "SG",
+     "target": "IN",
+     "traffic_volume_tbps": 1.52,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "IN",
+     "target": "HK",
+     "traffic_volume_tbps": 1.25,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "HK",
+     "target": "IN",
+     "traffic_volume_tbps": 2.37,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "IN",
+     "target": "JP",
+     "traffic_volume_tbps": 1.58,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "JP",
+     "target": "IN",
+     "traffic_volume_tbps": 2,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "SG",
+     "target": "HK",
+     "traffic_volume_tbps": 2.8,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "HK",
+     "target": "SG",
+     "traffic_volume_tbps": 2.53,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "SG",
+     "target": "JP",
+     "traffic_volume_tbps": 2.11,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "JP",
+     "target": "SG",
+     "traffic_volume_tbps": 1.41,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "SG",
+     "target": "KR",
+     "traffic_volume_tbps": 2.03,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "KR",
+     "target": "SG",
+     "traffic_volume_tbps": 1.4,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "SG",
+     "target": "ID",
+     "traffic_volume_tbps": 1.04,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "ID",
+     "target": "SG",
+     "traffic_volume_tbps": 0.54,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "SG",
+     "target": "AU",
+     "traffic_volume_tbps": 1.75,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "AU",
+     "target": "SG",
+     "traffic_volume_tbps": 0.89,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "SG",
+     "target": "CN",
+     "traffic_volume_tbps": 1.48,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "CN",
+     "target": "SG",
+     "traffic_volume_tbps": 1.04,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "JP",
+     "target": "KR",
+     "traffic_volume_tbps": 1.53,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "KR",
+     "target": "JP",
+     "traffic_volume_tbps": 1.33,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "JP",
+     "target": "HK",
+     "traffic_volume_tbps": 1.62,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "HK",
+     "target": "JP",
+     "traffic_volume_tbps": 1.86,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "JP",
+     "target": "AU",
+     "traffic_volume_tbps": 2.35,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "AU",
+     "target": "JP",
+     "traffic_volume_tbps": 1.59,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "JP",
+     "target": "CN",
+     "traffic_volume_tbps": 2.73,
+     "link_type": "Terrestrial",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "CN",
+     "target": "JP",
+     "traffic_volume_tbps": 2.71,
+     "link_type": "Terrestrial",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "JP",
+     "target": "ID",
+     "traffic_volume_tbps": 1.57,
+     "link_type": "Submarine cable",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "ID",
+     "target": "JP",
+     "traffic_volume_tbps": 0.97,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "KR",
+     "target": "CN",
+     "traffic_volume_tbps": 1.23,
+     "link_type": "Terrestrial",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "CN",
+     "target": "KR",
+     "traffic_volume_tbps": 1.07,
+     "link_type": "Terrestrial",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "KR",
+     "target": "HK",
+     "traffic_volume_tbps": 1.22,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "HK",
+     "target": "KR",
+     "traffic_volume_tbps": 1.66,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "CN",
+     "target": "HK",
+     "traffic_volume_tbps": 1.59,
+     "link_type": "Terrestrial",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "HK",
+     "target": "CN",
+     "traffic_volume_tbps": 1.86,
+     "link_type": "Terrestrial",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "CN",
+     "target": "IN",
+     "traffic_volume_tbps": 2.48,
+     "link_type": "Terrestrial",
+     "dominant_content": "Cloud & business"
+   },
+   {
+     "source": "IN",
+     "target": "CN",
+     "traffic_volume_tbps": 2.18,
+     "link_type": "Terrestrial",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "HK",
+     "target": "AU",
+     "traffic_volume_tbps": 1.4,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "AU",
+     "target": "HK",
+     "traffic_volume_tbps": 0.93,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "ID",
+     "target": "AU",
+     "traffic_volume_tbps": 1.02,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "AU",
+     "target": "ID",
+     "traffic_volume_tbps": 1.13,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "ID",
+     "target": "HK",
+     "traffic_volume_tbps": 0.57,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   },
+   {
+     "source": "HK",
+     "target": "ID",
+     "traffic_volume_tbps": 0.88,
+     "link_type": "Submarine cable",
+     "dominant_content": "Video streaming"
+   },
+   {
+     "source": "ID",
+     "target": "IN",
+     "traffic_volume_tbps": 0.75,
+     "link_type": "Submarine cable",
+     "dominant_content": "Social & web"
+   },
+   {
+     "source": "IN",
+     "target": "ID",
+     "traffic_volume_tbps": 0.87,
+     "link_type": "Submarine cable",
+     "dominant_content": "Gaming & downloads"
+   }
+  ]
+}
